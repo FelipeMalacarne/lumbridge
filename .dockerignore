@@ -1,0 +1,13 @@
+.git
+**/node_modules
+**/.env
+**/.env.*
+**/.yarn/install-state.gz
+client/build
+server/dist
+server/tsconfig.tsbuildinfo
+server/logs
+server/caches
+server/era-caches
+server/data/saves
+exports

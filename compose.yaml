@@ -1,0 +1,12 @@
+services:
+  tsps:
+    build: .
+    init: true
+    user: "${TSPS_UID:-1000}:${TSPS_GID:-100}"
+    stop_grace_period: 30s
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:43594:43594"
+    volumes:
+      - ./server/caches:/app/server/caches
+      - ./server/data/saves:/app/server/data/saves
